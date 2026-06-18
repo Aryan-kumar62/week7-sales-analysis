@@ -1,0 +1,7 @@
+
+SALES ANALYSIS REPORT
+=====================
+
+Total Sales : $3270
+Average Sale : $327.00
+Total Orders : 10
